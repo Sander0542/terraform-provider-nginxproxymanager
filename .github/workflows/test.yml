@@ -70,7 +70,7 @@ jobs:
           - '1.15.*'
     services:
       nginxproxymanager:
-        image: docker.io/jc21/nginx-proxy-manager:latest
+        image: docker.io/jc21/nginx-proxy-manager:2.17.0
         env:
           INITIAL_ADMIN_EMAIL: 'admin@example.com'
           INITIAL_ADMIN_PASSWORD: 'changeme'
