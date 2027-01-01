@@ -3,5 +3,8 @@
   "extends": [
     "local>Sander0542/renovate-config"
   ],
-  "autoApprove": true
+  "autoApprove": true,
+  "postUpdateOptions": [
+    "gomodTidyAll"
+  ]
 }
