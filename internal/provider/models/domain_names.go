@@ -1,4 +1,4 @@
-// Copyright (c) Sander Jochems
+// Copyright Sander Jochems 2025, 2027
 // SPDX-License-Identifier: MIT
 
 package models
