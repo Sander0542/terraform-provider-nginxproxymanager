@@ -75,9 +75,9 @@ jobs:
           INITIAL_ADMIN_EMAIL: 'admin@example.com'
           INITIAL_ADMIN_PASSWORD: 'changeme'
         ports:
-          - 80:80
-          - 81:81
-          - 443:443
+          - 8080:80
+          - 8081:81
+          - 8443:443
         volumes:
           - nginxproxymanager-data:/data
           - nginxproxymanager-letsencrypt:/etc/letsencrypt
@@ -104,7 +104,7 @@ jobs:
       - name: Run Acceptance Tests
         run: go test -v -cover ./internal/provider/
         env:
-          NGINXPROXYMANAGER_URL: 'http://localhost:81'
+          NGINXPROXYMANAGER_URL: 'http://localhost:8081'
           NGINXPROXYMANAGER_USERNAME: 'admin@example.com'
           NGINXPROXYMANAGER_PASSWORD: 'changeme'
           TF_ACC: '1'
