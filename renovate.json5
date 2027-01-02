@@ -3,6 +3,9 @@
   "extends": [
     "local>Sander0542/renovate-config"
   ],
+  "lockFileMaintenance": {
+    "enabled": true
+  },
   "autoApprove": true,
   "postUpdateOptions": [
     "gomodTidyAll"
